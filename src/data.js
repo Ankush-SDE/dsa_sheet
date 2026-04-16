@@ -18,10 +18,10 @@ export const DSA_TOPICS = [
     description: "Master character manipulation.",
     color: "#ec4899",
     problems: [
-      { id: 6, title: "Valid Palindrome", difficulty: "Easy", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/valid-palindrome/" },
-      { id: 7, title: "Valid Anagram", difficulty: "Easy", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/valid-anagram/" },
-      { id: 8, title: "Longest Substring Without Repeating Characters", difficulty: "Medium", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/longest-substring-without-repeating-characters/" },
-      { id: 9, title: "Group Anagrams", difficulty: "Medium", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/group-anagrams/" }
+      { id: 7, title: "Valid Palindrome", difficulty: "Easy", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/valid-palindrome/" },
+      { id: 8, title: "Valid Anagram", difficulty: "Easy", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/valid-anagram/" },
+      { id: 9, title: "Longest Substring Without Repeating Characters", difficulty: "Medium", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/longest-substring-without-repeating-characters/" },
+      { id: 10, title: "Group Anagrams", difficulty: "Medium", solved: false, platform: "LeetCode", link: "https://leetcode.com/problems/group-anagrams/" }
     ]
   },
   {
